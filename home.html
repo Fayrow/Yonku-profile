@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/minecraft-4" rel="stylesheet">
+    <link rel="stylesheet" href="./home.css">
+    <title>Yonku</title>
+</head>
+<body>
+<div class="cursor"></div>
+<script type="module" src="stats.js"></script>
+<script type="module" src="firebase.js"></script>
+<div id="intro-screen">
+<div class="intro-text">Click for continue..</div>
+</div>
+
+    <div class="perspective-container">
+        <div class="big_window" id="bigWindow">
+            <div class="avatar_banner">
+                <img class="banner" src="./img/banner.png" alt="">
+                <img class="ava" src="./img/avataer.png" alt="">
+            </div>
+            <div class="nickname-wrapper">
+                <canvas id="dotsCanvas"></canvas>
+                <p class="nickname">Shinrin aka Yonku</p>
+            </div>
+            <div class="icon">
+            
+                <a href="https://discord.gg/Mizure" class="icon-item">
+                    <img src="./img/discord-icon.svg" alt="">
+                    <span class="tooltip">Mizure</span>
+                </a>
+            
+                <a href="https://t.me/yonkudsgn" class="icon-item">
+                    <img src="./img/telega.png" alt="">
+                    <span class="tooltip">Portfolio</span>
+                </a>
+            
+                <a href="https://t.me/withouthugs" class="icon-item">
+                    <img src="./img/telega.png" alt="">
+                    <span class="tooltip">My</span>
+                </a>
+            
+            </div>
+            <div class="container">
+                <div class="cardd">
+                    <div class="information">
+                        <img class="avayar" src="./img/avataer.png" alt="">
+                        <div class="infor2">
+                            <div class="nick_badge">
+                                <p>Shinrin aka Yonku</p>
+                                <img src="./img/badge1.png" alt="">
+                                <img class="nitroo" src="./img/nitro.png" alt="">
+                            </div>
+                            <p class="bio">Design? - discord.gg/mizure</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cardd1">
+                    <img id="cover" src="./img/1.jpg" alt="Cover">
+                    <div class="audio-player">
+                        <h3 id="track-title">Название трека</h3>
+                        <div class="controls">
+                            <button id="prev-btn" class="b11"><img class="ico11" src="./img/previous.png" alt=""></button>
+                            <button id="play-btn"><img class="img_icon" src="./img/play.png" alt=""></button>
+                            <button id="next-btn" class="b11"><img class="ico11" src="./img/next.png" alt=""></button>
+                        </div>
+                        <div class="controll">
+                            <div class="progress-container">
+                                <span id="current-time">0:00</span>
+                                <input class="volll" id="progress" type="range" min="0" max="100" value="0">
+                                <span id="duration">0:00</span>
+                            </div>
+                            <div class="volume-container">
+                                <span><img class="voll" src="./img/vol.png" alt=""></span>
+                                <input class="volll" type="range" id="volume-slider" min="0" max="1" step="0.1" value="0.5">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                    <div class="site-stats">
+                    
+                        <div class="stat-card" id="views-card">
+                            <img src="./img/view.png" alt="">
+                            <span id="views-count">0</span>
+                        </div>
+                    
+                        <button class="stat-card like-btn" id="like-btn">
+                            <img src="./img/heart.png" alt="">
+                            <span id="likes-count">0</span>
+                        </button>
+                    
+                        <button class="stat-card dislike-btn" id="dislike-btn">
+                            <img src="./img/dislike.png" alt="">
+                            <span id="dislikes-count">0</span>
+                        </button>
+                    
+                    
+                    </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./home.js"></script>
+</body>
+</html>
